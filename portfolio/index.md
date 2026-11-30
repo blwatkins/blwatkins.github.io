@@ -1,13 +1,11 @@
 ---
 title: 'Portfolio'
+description: 'Links to projects and websites in Brittni''s full portfolio.'
 layout: 'custom-post'
-author:
-  - 'Brittni Watkins'
 date: 2026-04-28
 modified_date: 2026-09-03
 toc: true
 read_time: false
-description: 'Links to projects and websites in Brittni''s full portfolio.'
 ---
 
 ## Artist Portfolio
