@@ -1,5 +1,7 @@
 # [blwatkins.github.io](https://blwatkins.github.io/)
 
+## About
+
 GitHub Pages repository for Brittni Watkins.
 
 ## Project Links and Status Badges
