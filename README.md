@@ -4,7 +4,7 @@
 
 GitHub Pages repository for Brittni Watkins.
 
-## Project Links and Status Badges
+## Repo Status Badges
 
 ### [GitHub](https://github.com/blwatkins/blwatkins.github.io)
 
@@ -26,7 +26,7 @@ GitHub Pages repository for Brittni Watkins.
 
 - [Resources and References](https://blwatkins.github.io/resources-and-references.html)
 
-## Thank Yous
+## Thank You
 
 A huge thank you to all the open source contributors who have made this project possible by creating and maintaining the libraries and tools used in this project, and to the open source community for fostering collaboration and innovation.
 
