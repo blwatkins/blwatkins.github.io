@@ -24,8 +24,7 @@ A link to the show will be posted when it becomes available.
 
 ### Software Packages
 
-- [TypeScript Utilities (`@blwatkins/utils`)](https://blwatkins.github.io/typescript-utils/)
-- [TypeScript Color Utilities (`@blwatkins/color-utils`)](https://blwatkins.github.io/typescript-color-utils/)
+Coming soon!
 
 ## About Brittni
 
