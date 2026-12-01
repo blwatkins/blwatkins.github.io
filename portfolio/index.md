@@ -3,7 +3,7 @@ title: 'Portfolio'
 description: 'Links to projects and websites in Brittni''s full portfolio.'
 layout: 'custom-post'
 date: 2026-04-28
-modified_date: 2026-09-03
+modified_date: 2026-11-30
 toc: true
 read_time: false
 ---
@@ -26,10 +26,7 @@ Coming soon!
 
 ## npm Packages
 
-Public JavaScript and TypeScript packages published to the npm package registry.
-
-- [TypeScript Utilities (`@blwatkins/utils`)](https://blwatkins.github.io/typescript-utils/)
-- [TypeScript Color Utilities (`@blwatkins/color-utils`)](https://blwatkins.github.io/typescript-color-utils/)
+Coming soon!
 
 ## Templates
 
