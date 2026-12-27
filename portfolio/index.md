@@ -3,7 +3,7 @@ title: 'Portfolio'
 description: 'Links to projects and websites in Brittni''s full portfolio.'
 layout: 'custom-post'
 date: 2026-04-28
-modified_date: 2026-11-30
+modified_date: 2026-12-27
 toc: true
 read_time: false
 ---
@@ -26,7 +26,13 @@ Coming soon!
 
 ## npm Packages
 
-Coming soon!
+- [`@blwatkins/eslint-config`](https://blwatkins.github.io/typescript-studio/projects/packages/eslint-config/)
+
+## Studios
+
+Programming language monorepos for projects, libraries, applications, and APIs.
+
+- [TypeScript Studio](https://blwatkins.github.io/typescript-studio/)
 
 ## Templates
 
