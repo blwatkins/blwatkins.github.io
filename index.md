@@ -6,7 +6,10 @@ layout: 'page'
 ## Ongoing
 
 Brittni does not have any ongoing shows or exhibitions at this time.
+
 Check back later, or [subscribe to the Brittni Builds newsletter](https://brittnibuilds.beehiiv.com/) to get email updates about any new events!
+
+Ongoing digital exhibitions, available via website or digital platform, are listed below.
 
 ## Digital Exhibitions
 
