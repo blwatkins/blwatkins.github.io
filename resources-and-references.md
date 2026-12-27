@@ -8,7 +8,7 @@ toc: true
 read_time: false
 ---
 
-## Programming Languages
+## Languages
 
 ### HTML & CSS
 
