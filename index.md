@@ -8,6 +8,16 @@ layout: 'page'
 Brittni does not have any ongoing shows or exhibitions at this time.
 Check back later, or [subscribe to the Brittni Builds newsletter](https://brittnibuilds.beehiiv.com/) to get email updates about any new events!
 
+## Digital Exhibitions
+
+### [Ten Moir Gallery](https://www.tenmoirgallery.com/)
+
+<div style="text-align: center;">
+  <img src="https://www.tenmoirgallery.com/wp-content/uploads/2026/12/Brittni-Watkins-Sinking-Clouds-A-Parallel-Lines-Variation-scaled.png" alt="Sinking Clouds, a Parallel Lines Variation" style="width: 100%; height: 5em; object-fit: cover; object-position: 50% 5%;"></img>
+</div>
+
+"Sinking Clouds", a variation of Brittni's *Parallel Lines* algorithm was selected as a finalist for [Ten Moir Gallery's December 2026 Abstract Curated Collectors Showcase](https://www.tenmoirgallery.com/all-abstract-collectors-showcase-dec-2026/).
+
 ## Upcoming
 
 ### January 2027
@@ -16,7 +26,7 @@ A variation of Brittni's *Parallel Lines* algorithm has been selected for the Wi
 This show will be a public digital exhibition.
 A link to the show will be posted when it becomes available.
 
-## Works in Progress
+## Published Work
 
 ### Algorithmic Art
 
@@ -24,7 +34,7 @@ A link to the show will be posted when it becomes available.
 
 ### Software Packages
 
-Coming soon!
+- [`@blwatkins/eslint-config`](https://blwatkins.github.io/typescript-studio/projects/packages/eslint-config/)
 
 ## About Brittni
 
