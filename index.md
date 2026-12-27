@@ -2,6 +2,7 @@
 title: 'Brittni Watkins'
 layout: 'page'
 ---
+{%- include general-style.html -%}
 
 ## Ongoing
 
@@ -15,8 +16,11 @@ Ongoing digital exhibitions, available via a website or digital platform, are li
 
 ### [Ten Moir Gallery](https://www.tenmoirgallery.com/)
 
-<div style="text-align: center;">
-  <img src="https://www.tenmoirgallery.com/wp-content/uploads/2026/12/Brittni-Watkins-Sinking-Clouds-A-Parallel-Lines-Variation-scaled.png" alt="Sinking Clouds, a Parallel Lines Variation" style="width: 100%; height: 5em; object-fit: cover; object-position: 50% 5%;" />
+<div class="section" style="text-align: center;">
+  <img class="banner"
+       style="object-position: 50% 10%;"
+       src="https://www.tenmoirgallery.com/wp-content/uploads/2026/12/Brittni-Watkins-Sinking-Clouds-A-Parallel-Lines-Variation-scaled.png"
+       alt="Sinking Clouds, a Parallel Lines Variation" />
 </div>
 
 "Sinking Clouds", a variation of Brittni's *Parallel Lines* algorithm, was selected as a finalist for [Ten Moir Gallery's December 2026 Abstract Curated Collectors Showcase](https://www.tenmoirgallery.com/all-abstract-collectors-showcase-dec-2026/).
